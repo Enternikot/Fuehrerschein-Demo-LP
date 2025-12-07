@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --ui-primary: var(--color-stone-700);
+}
+
+@theme {
+  --font-headline: 'Gravitas One';
+}
